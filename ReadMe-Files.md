@@ -1,0 +1,1 @@
+* [Persistence (NOK)](https://github.com/intechinfo/GoM/blob/BiteOfTheDead/GoM.Core.Persistence)
