@@ -15,7 +15,7 @@ The project has been built by 29 students in a week.
 * Command line interpretor
 
 ## Projects
-* **GoM.Core.Abstractions** : Project containing interface used to define muatable and immutable objects
+* **GoM.Core.Abstractions** : Project containing interface used to define mutable and immutable objects
 * **GoM.Core.Mutable** : Project containing implemented objects as Mutable
 * **GoM.Core.Immutable** : Project containing implemented objects as Immutable 
 * **GoM.Core.Persistence** : Project implementing the management of folder .gom, which persists 
