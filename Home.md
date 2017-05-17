@@ -23,8 +23,8 @@ The project has been built by 29 students in a week.
 * **GoM.Core.FSAnalyzer** : Project implementing the whole identification of the package and composing language
 
 ## Getting Started
-To start, open your command prompt
-Type the following command :    
+At first, open your command prompt
+You shall create a repository instance in GoM, also type the following command :    
 `gom init`    
 To show the current folder :    
 `gom files `   
