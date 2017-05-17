@@ -1,3 +1,4 @@
+[Getting Started](https://github.com/intechinfo/GoM/wiki#getting-started)    
 [Handlers and Dispatcher](https://github.com/intechinfo/GoM/wiki/Handlers-and-dispatcher)    
  * [Handler C#](https://github.com/intechinfo/GoM/wiki/Handler-C%23)
  * [Handler Javascript](https://github.com/intechinfo/GoM/wiki/Handler-JavaScript)
