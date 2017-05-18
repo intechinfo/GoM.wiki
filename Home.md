@@ -5,7 +5,8 @@ GoM is a command-line application.
 GoM has been started to offer an open-source solution for a specific need of code management. 
 
 ## Initial stats 
-The project has been built by 29 students in a week. 
+* Duration : *a week*
+* Team : *29 students*
 
 ## Technologies involved
 * Git connector
