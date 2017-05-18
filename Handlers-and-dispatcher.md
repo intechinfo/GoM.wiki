@@ -11,7 +11,8 @@ These is only one function : IReadOnlyCollection<IProject> Analyze(string path)
 3) The Handler will Read() ( cf. [Handlers](https://github.com/intechinfo/GoM/wiki/Handlers-and-dispatcher#handlers))
 4) Return an IReadOnlyCollection<IProject>
 
-Entry : The path of folder to analyze </br>
+Entry : The path of folder to analyze
+
 Return : IReadOnlyCollection<IProject>
 
 # Handlers
