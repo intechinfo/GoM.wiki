@@ -24,8 +24,8 @@ The project has been built by 29 students in a week.
 
 ## Getting Started
 Use the installer in the folder downloaded [here]().    
-On your desktop, open the file GoM.exe.
-A command prompt will open. 
+On your desktop, open the file GoM.exe.   
+A command prompt will open.   
 You shall create a repository instance in GoM, also type the following command :    
 `gom init`    
 To show the current folder :    
