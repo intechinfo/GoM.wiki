@@ -23,7 +23,7 @@ The project has been built by 29 students in a week.
 * **GoM.Core.FSAnalyzer** : Project implementing the whole identification of the package and composing language
 
 ## Getting Started
-Use the installer in the folder downloaded [here]().
+Use the installer in the folder downloaded [here]().    
 On your desktop, open the file GoM.exe.
 A command prompt will open. 
 You shall create a repository instance in GoM, also type the following command :    
