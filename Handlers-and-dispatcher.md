@@ -21,6 +21,12 @@ Return : `IReadOnlyCollection<IProject>`
 
 # Handlers
 
+## Methods 
+
+**Sniff**: This method analyze the root folder given in the constructor and determine the project's type, the Sniff method can call another Handler to dispatch the work.
+
+**Read**: The Read method parses dependencies of the project and return a new `Project `object containing the discovered dependencies.
+
 ## List of handlers by languages
 * [C#](https://github.com/intechinfo/GoM/wiki/Handler-C%23)
 * [JavaScript](https://github.com/intechinfo/GoM/wiki/Handler-JavaScript)
