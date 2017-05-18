@@ -1,17 +1,17 @@
 # Dispatcher
 
-Dispatcher is represented by interface IProjectFolderController
+Dispatcher is represented by interface _IProjectFolderController_
 
 These is only one function : IReadOnlyCollection<IProject> Analyze(string path)
 
-Feature of Analyze: 
+**Feature of Analyze** : 
 
 1) Check if folder .git exist
 2) Then we sniff each folder to find the appropriate Handler to dispatch
 3) The Handler will Read() (cf. Handlers)
 4) Return an IReadOnlyCollection<IProject>
 
-Entry : The path of folder to analyze
+Entry : The path of folder to analyze </br>
 Return : IReadOnlyCollection<IProject>
 
 # Handlers
