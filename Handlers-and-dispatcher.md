@@ -6,7 +6,7 @@ Dispatcher is represented by interface `IProjectFolderController`
 
 Implementation : `ProjectFolderController`
 
-These is only one function : `IReadOnlyCollection<IProject> Analyze(string path)`
+These is only one function : `IReadOnlyCollection<IProject> Analyze(IFileProvider rootPath)`
 
 **Feature of Analyze** : 
 
@@ -15,7 +15,7 @@ These is only one function : `IReadOnlyCollection<IProject> Analyze(string path)
 3. The Handler will `Read()` (cf. [Handlers](https://github.com/intechinfo/GoM/wiki/Handlers-and-dispatcher#handlers))
 4. Return an `IReadOnlyCollection<IProject>`
 
-Entry : The `path` of folder to analyze
+Entry : The `IFileProvider rootPath` to analyze
 
 Return : `IReadOnlyCollection<IProject>`
 
