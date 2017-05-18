@@ -23,7 +23,7 @@ Return : `IReadOnlyCollection<IProject>`
 
 Namespace : **GoM.Core.FSAnalyzer**
 
-Interface `IProjectFolderHandler`
+Interface : `IProjectFolderHandler`
 
 Implémentation : `ProjectFolderHandler`
 
