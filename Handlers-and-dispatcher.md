@@ -21,6 +21,12 @@ Return : `IReadOnlyCollection<IProject>`
 
 # Handlers
 
+Namespace : **GoM.Core.FSAnalyzer**
+
+Interface `IProjectFolderHandler`
+
+Implémentation : `ProjectFolderHandler`
+
 ## Methods 
 
 **Sniff**: This method analyze the root folder given in the constructor and determine the project's type, the Sniff method can call another Handler to dispatch the work.
