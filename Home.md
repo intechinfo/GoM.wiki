@@ -23,10 +23,15 @@ The project has been built by 29 students in a week.
 * **GoM.Core.FSAnalyzer** : Project implementing the whole identification of the package and composing language
 
 ## Getting Started
-At first, open your command prompt
+Use the installer in the folder downloaded [here]().
+On your desktop, open the file GoM.exe.
+A command prompt will open. 
 You shall create a repository instance in GoM, also type the following command :    
 `gom init`    
 To show the current folder :    
 `gom files `   
 You can find all the commands [here (NOK)](https://github.com/intechinfo/GoM/tree/Cubado/GoM.Core.CommandLine)
+
+## External packages
+* [Libgit2sharp](https://github.com/libgit2/libgit2sharp)
 ### On Build
