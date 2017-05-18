@@ -4,7 +4,7 @@ Namespace : **GoM.Core.FSAnalyzer**
 
 Dispatcher is represented by interface `IProjectFolderController`
 
-Implémentation : `ProjectFolderController`
+Implementation : `ProjectFolderController`
 
 These is only one function : `IReadOnlyCollection<IProject> Analyze(string path)`
 
@@ -25,7 +25,7 @@ Namespace : **GoM.Core.FSAnalyzer**
 
 Interface : `IProjectFolderHandler`
 
-Implémentation : `ProjectFolderHandler`
+Implementation : `ProjectFolderHandler`
 
 ## Methods 
 
