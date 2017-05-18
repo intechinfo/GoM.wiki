@@ -7,7 +7,7 @@ These is only one function : `IReadOnlyCollection<IProject> Analyze(string path)
 **Feature of Analyze** : 
 
 1. Check if folder .git exist
-2. Then we `Sniff()` each folder to find the appropriate Handler to dispatch
+2. Then we `Sniff()` ( cf. [Handlers](https://github.com/intechinfo/GoM/wiki/Handlers-and-dispatcher#handlers)) each folder to find the appropriate Handler to dispatch
 3. The Handler will `Read()` ( cf. [Handlers](https://github.com/intechinfo/GoM/wiki/Handlers-and-dispatcher#handlers))
 4. Return an `IReadOnlyCollection<IProject>`
 
