@@ -1,6 +1,10 @@
 # Dispatcher
 
+Namespace : **GoM.Core.FSAnalyzer**
+
 Dispatcher is represented by interface `IProjectFolderController`
+
+Implémentation : `ProjectFolderController`
 
 These is only one function : `IReadOnlyCollection<IProject> Analyze(string path)`
 
