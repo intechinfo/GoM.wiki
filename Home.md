@@ -22,6 +22,7 @@ GoM has been started to offer an open-source solution for a specific need of cod
 * **GoM.Core.Persistence** : Project implementing the management of folder .gom, which persists 
 * **GoM.Feeds** : Project implementing tools for managing feed in the package managers
 * **GoM.Core.FSAnalyzer** : Project implementing the whole identification of the package and composing language
+* **GoM.GitFileProvider** : Project implementing a file explorer on git repository
 
 ## Getting Started
 Use the installer in the folder downloaded [here]().    
