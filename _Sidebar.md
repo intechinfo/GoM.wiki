@@ -1,6 +1,4 @@
 [Getting Started](https://github.com/intechinfo/GoM/wiki#getting-started)    
-
-[Download](https://github.com/intechinfo/GoM/wiki/Download)
      
 [All commands](https://github.com/intechinfo/GoM/tree/develop/GoM)
 
