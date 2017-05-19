@@ -34,4 +34,3 @@ You can find all the commands [here (NOK)](https://github.com/intechinfo/GoM/tre
 
 ## External packages
 * [Libgit2sharp](https://github.com/libgit2/libgit2sharp)
-### On Build
