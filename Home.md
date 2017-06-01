@@ -30,7 +30,7 @@ You shall create a repository instance in GoM, also type the following command :
 `gom init`    
 To show the current folder :    
 `gom files `   
-You can find all the commands [here (NOK)](https://github.com/intechinfo/GoM/tree/Cubado/GoM.Core.CommandLine)
+You can find all the commands [here](https://github.com/intechinfo/GoM/tree/Cubado/GoM.Core.CommandLine)
 
 ## External packages
 * [Libgit2sharp](https://github.com/libgit2/libgit2sharp)
