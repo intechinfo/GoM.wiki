@@ -23,7 +23,7 @@ GoM is a command-line application.
 * **GoM.GitFileProvider** : Project implementing a file explorer on git repository
 
 ## Getting Started
-Use the installer downloadable [here]().    
+Use the installer downloadable [here](https://github.com/intechinfo/GoM/releases).    
 On your desktop, open the file GoM.exe.   
 A command prompt will open.   
 You shall create a repository instance in GoM, also type the following command :    
